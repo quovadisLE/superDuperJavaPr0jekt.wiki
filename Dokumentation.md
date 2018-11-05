@@ -8,4 +8,5 @@ Vorstellung der Präsentation, danach treffen in der Übung folgende Sachen besc
 1. Verwendung des iCal4j Bibliothek zum Import von Kalender Daten. Import aus [Ferienwiki](https://www.ferienwiki.de/).
 2. Änderungen am Lucid Chart Diagramm
 3. Verwendete Entwicklungsumgebung: IntelliJ IDEA 2018.2.3
+4. Events haben eine Methode zur Ausgabe eines Timers
 
