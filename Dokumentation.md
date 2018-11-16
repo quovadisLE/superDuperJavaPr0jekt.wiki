@@ -10,4 +10,5 @@ Vorstellung der Präsentation, danach treffen in der Übung folgende Sachen besc
 3. Verwendete Entwicklungsumgebung: IntelliJ IDEA 2018.2.3
 4. Events haben eine Methode zur Ausgabe eines Timers
 5. KEINE EMAIL NOTIFICATION
-
+##16.11 Weakly Meeting
+1. Fertigstellung KLassen Diagramm
